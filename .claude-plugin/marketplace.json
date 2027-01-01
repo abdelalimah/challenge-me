@@ -1,0 +1,12 @@
+{
+  "name": "challenge-me",
+  "description": "The challenge-me skill for Claude Code.",
+  "owner": { "name": "abdelalimah" },
+  "plugins": [
+    {
+      "name": "challenge-me",
+      "source": "./",
+      "description": "Live challenge sessions that stress-test your thinking, optionally in the role of a persona."
+    }
+  ]
+}
